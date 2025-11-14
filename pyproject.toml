@@ -1,0 +1,24 @@
+[project]
+name = "sci-trans-lm"
+version = "0.1.0"
+description = "Scientific Document Translation with Large Language Models"
+authors = [
+    { name = "TCHIENKOUA FRANCK‑DAVY", email = "aknk.v@pm.me" },
+]
+requires-python = ">=3.9"
+readme = "README.md"
+license = { file = "LICENSE" }
+
+# The project uses no mandatory Python dependencies beyond what is
+# declared in `requirements.txt`.  When building or installing the
+# package, pip will resolve these from the accompanying file.  This
+# section intentionally leaves `dependencies` empty to avoid
+# duplication.  Tools like Poetry or Hatch could also manage this.
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

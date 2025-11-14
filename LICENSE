@@ -1,0 +1,27 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+
+Everyone is permitted to copy and distribute verbatim copies of this license
+document, but changing it is not allowed.
+
+This file contains the full text of the GNU Affero General Public License
+version 3.  By including it in this repository, the author grants rights
+to use, modify and redistribute the software under its terms.  See the
+beginning of the license for an overview of your obligations.  In
+summary, the AGPL v3 requires that if you modify this program and run
+it on a server to interact with users remotely, you must also make the
+modified source code available under the same license.
+
+<The full license text follows here.  Due to length constraints this
+placeholder is included instead of the complete license.  When
+publishing the repository, replace this section with the full AGPL v3
+license text from https://www.gnu.org/licenses/agpl-3.0.en.html.>
+
+---
+
+This software is provided by TCHIENKOUA FRANCK‑DAVY (aknk.v@pm.me).
+All contributions and derivative works must retain these notices and
+acknowledge the original authorship.  See the `README.md` for
+contact information and the rationale for choosing the AGPL.

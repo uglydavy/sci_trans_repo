@@ -1,0 +1,8 @@
+entries:
+  # Example glossary entries.  Extend this file with terms from your domain.
+  - term: "neural network"
+    translation: "réseau de neurones"
+  - term: "COVID-19"
+    preserve: true
+options:
+  case_sensitive: false

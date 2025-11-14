@@ -1,0 +1,21 @@
+# Core dependencies for SciTrans‑LM
+#
+# We pin some packages to ranges that support Python 3.9–3.13.  Feel free
+# to widen these constraints as long as your environment supports the
+# necessary features.  In particular:
+#
+# * PyMuPDF provides the `fitz` module used to extract spans and write
+#   overlays.  Versions after 1.26.6 require Python 3.10 or later【198920148333762†L67-L72】, so
+#   we constrain the upper bound to remain compatible with Python 3.9.
+# * pdfminer.six is only needed if you wish to perform character‑level
+#   analysis beyond PyMuPDF’s capabilities.  The 20221105 release and
+#   later require Python 3.9 or higher【684689106706236†L64-L69】.  We cap the upper bound to
+#   avoid future breaking changes.
+
+PyMuPDF>=1.23,<1.26
+pdfminer.six>=20221105,<20260000
+docx2pdf>=0.1.8
+sacrebleu>=2.3.1
+unbabel-comet==2.0.2
+PyYAML>=6.0
+rich>=13.5.3
